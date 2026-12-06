@@ -128,10 +128,3 @@ NovaFlow-BPMS/
 برای مطالعه راهنمای کامل پیکربندی HTTPS/Wildcard SSL، ارتقای بدون از دست رفتن داده‌ها و حذف ایمن، فایل [INSTALL.md](INSTALL.md) را ببینید.
 
 ---
-
-## توسعه‌دهنده و ارتباط با ما
-
-* **توسعه‌دهنده و معمار سامانه:** شهاب ناظمی (Shahab Nazemi)
-* **ایمیل:** `shahab.nazemi@gmail.com`
-* **مخزن گیت‌هاب:** [https://github.com/NazemiSh/NovaFlow-BPMS](https://github.com/NazemiSh/NovaFlow-BPMS)
-* **ارتباط مستقیم در واتساپ:** [https://wa.me/qr/X7NJ6BHTONWWF1](https://wa.me/qr/X7NJ6BHTONWWF1)
